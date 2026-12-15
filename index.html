@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>光復南路 · 入住資訊 | Guangfu S. Rd. · Check-in Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Noto+Serif+TC:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f5f0e8;--white:#faf8f4;--ink:#1a1714;--ink2:#3d3833;--gold:#b8975a;--gold2:#d4b47a;--rust:#8b4a2b;--line:rgba(184,151,90,.28)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Noto Serif TC',serif;font-weight:300;line-height:1.85;overflow-x:hidden}
+.en{display:block;color:#7a726b;line-height:1.65;margin-top:3px;font-family:'Cormorant Garamond','Noto Serif TC',serif;font-size:.95rem}
+header{position:relative;text-align:center;padding:72px 24px 40px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse 80% 60% at 50% 0,rgba(184,151,90,.14),transparent)}
+.lang{position:absolute;top:16px;right:16px;display:flex;gap:4px}
+.lang button{background:none;border:1px solid var(--line);padding:5px 12px;font-size:11px;letter-spacing:1.5px;cursor:pointer;font-family:'Cormorant Garamond',serif;color:var(--ink2)}
+.lang button.on,.lang button:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.tag{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:11px;letter-spacing:4px;color:var(--gold);border:1px solid var(--line);padding:6px 18px;margin-bottom:22px}
+h1{font-family:'Cormorant Garamond','Noto Serif TC',serif;font-weight:300;font-size:clamp(2rem,6vw,3rem);letter-spacing:.06em;line-height:1.25}
+.addr{margin-top:16px;font-size:.85rem;color:var(--ink2);letter-spacing:1px}
+nav{display:flex;overflow-x:auto;background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav a{flex:1;min-width:78px;text-align:center;padding:10px;font-size:12px;letter-spacing:2px;line-height:1.4;text-decoration:none;color:var(--ink2);border-right:1px solid var(--line);white-space:nowrap}
+nav a .en{font-size:.72rem;letter-spacing:1px;margin:0;color:var(--gold)}
+nav a:hover{background:var(--gold);color:#fff}
+nav a:hover .en{color:#fff}
+main{max-width:780px;margin:0 auto;padding:0 22px 70px}
+.hello{margin:44px 0 40px;padding:30px 28px;border:1px solid var(--line);background:linear-gradient(135deg,var(--white),rgba(184,151,90,.06));text-align:center;font-size:.95rem;color:var(--ink2)}
+section{margin-bottom:48px;scroll-margin-top:70px}
+h2{font-weight:400;font-size:1.25rem;letter-spacing:.14em;padding-bottom:14px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+h2 .en{font-size:.85rem;letter-spacing:4px;color:var(--gold);text-transform:uppercase}
+.addrbox{border:1px solid var(--line);background:var(--white);padding:20px 24px;margin-bottom:16px;font-size:1rem;letter-spacing:.5px}
+.mapbtn{display:block;text-align:center;background:var(--ink);color:var(--cream);text-decoration:none;padding:18px;letter-spacing:3px;font-size:.92rem;margin-bottom:26px}
+.mapbtn:hover{background:var(--gold)}
+.mapbtn .en{color:var(--gold2);letter-spacing:2px}
+.step{display:grid;grid-template-columns:34px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid rgba(184,151,90,.14)}
+.step:last-child{border-bottom:0}
+.n{width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;color:var(--gold);font-weight:600}
+.t{font-size:.92rem;color:var(--ink2);padding-top:3px}
+.wifi{background:var(--ink);color:var(--cream);padding:26px 30px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.wifi label{display:block;font-size:10px;letter-spacing:3px;color:var(--gold2);margin-bottom:4px}
+.wifi span{font-family:'Cormorant Garamond',serif;font-size:1.4rem;letter-spacing:1.5px;word-break:break-all}
+.alert{border-left:3px solid var(--rust);background:rgba(139,74,43,.06);color:var(--rust);padding:16px 20px;font-size:.88rem;margin-top:20px;border-radius:0 4px 4px 0}
+.alert .en{color:var(--rust)}
+.thanks{text-align:center;margin-top:22px;font-size:.88rem;color:var(--ink2)}
+.rule{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid rgba(184,151,90,.14);font-size:.9rem;color:var(--ink2)}
+.rule:last-child{border-bottom:0}
+.rule b.i{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:.95rem;padding-top:1px}
+.warn{color:var(--rust)}
+h3.grp{font-weight:500;font-size:1rem;letter-spacing:.1em;margin:30px 0 4px}
+h3.grp .en{display:inline;color:var(--gold);letter-spacing:3px;font-size:.85rem;margin-left:8px}
+.place{padding:16px 0;border-bottom:1px solid rgba(184,151,90,.16)}
+.pn{font-weight:500;font-size:.98rem}
+.pn .en{color:var(--gold);letter-spacing:1px;font-weight:400;margin-top:0}
+.pd{font-size:.88rem;color:var(--ink2);margin-top:4px}
+.pl{display:inline-block;margin-top:6px;color:var(--gold);font-size:.8rem;letter-spacing:1.5px;text-decoration:none;border-bottom:1px solid var(--line)}
+.note{font-size:.8rem;color:#8a8078;text-align:center;margin-top:22px}
+.note .en{color:#8a8078}
+footer{text-align:center;padding:36px 20px;border-top:1px solid var(--line);font-size:.8rem;color:#9c9088;letter-spacing:1.5px}
+footer span{color:var(--gold)}
+@media(max-width:560px){.wifi{grid-template-columns:1fr}header{padding:68px 20px 32px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="lang">
+    <button class="on" onclick="setLang('both',this)">中/EN</button>
+    <button onclick="setLang('zh',this)">中文</button>
+    <button onclick="setLang('en',this)">EN</button>
+  </div>
+  <div class="tag">TAIPEI · DA'AN DISTRICT</div>
+  <h1>入住資訊<span class="en" style="font-size:1.6rem;color:var(--ink)">Check-in Guide</span></h1>
+  <div class="addr">台北市大安區光復南路72巷23弄25號1樓<span class="en">1F., No. 25, Aly. 23, Ln. 72, Guangfu S. Rd., Da'an Dist., Taipei City</span></div>
+</header>
+
+<nav>
+  <a href="#checkin"><span class="zh">入住</span><span class="en">Check-in</span></a>
+  <a href="#wifi"><span class="zh">WiFi</span><span class="en">WiFi</span></a>
+  <a href="#rules"><span class="zh">規則</span><span class="en">Rules</span></a>
+  <a href="#policy"><span class="zh">政策</span><span class="en">Policy</span></a>
+  <a href="#nearby"><span class="zh">周邊</span><span class="en">Nearby</span></a>
+</nav>
+
+<main>
+  <div class="hello">
+    <div class="zh">您好，歡迎入住！<br>請依照以下步驟進入房間，如有任何問題，歡迎隨時與我們聯繫。</div>
+    <div class="en">Hello, welcome! Please follow the steps below to reach your room. If you have any questions, feel free to contact us.</div>
+  </div>
+
+  <section id="checkin">
+    <h2><span class="zh">入住指南</span><span class="en">Check-in instructions</span></h2>
+    <div class="addrbox">📍 <span class="zh">台北市大安區光復南路72巷23弄25號1樓</span><span class="en">1F., No. 25, Aly. 23, Ln. 72, Guangfu S. Rd., Da'an Dist., Taipei City</span></div>
+    <a class="mapbtn" href="https://www.google.com/maps/search/?api=1&amp;query=台北市大安區光復南路72巷23弄25號" target="_blank" rel="noopener"><span class="zh">在 Google 地圖開啟</span><span class="en">Open in Google Maps</span></a>
+
+    <div class="step"><div class="n">1</div><div class="t">
+      <span class="zh">抵達房源時，<b>大門左側有鑰匙密碼盒</b>，請按照入住影片輸入密碼。</span>
+      <span class="en">When you arrive, there is a <b>key code box on the left of the main door</b>. Please enter the code as shown in the check-in video.</span></div></div>
+    <div class="step"><div class="n">2</div><div class="t">
+      <span class="zh">取出鑰匙，開啟大門。</span>
+      <span class="en">Take out the key and open the main door.</span></div></div>
+    <div class="step"><div class="n">3</div><div class="t">
+      <span class="zh">請記得隨手<b>關門</b>。</span>
+      <span class="en">Please remember to <b>close the door</b> behind you.</span></div></div>
+    <div class="step"><div class="n">4</div><div class="t">
+      <span class="zh">請參閱入住影片抵達您的房間。</span>
+      <span class="en">Please follow the check-in video to reach your room.</span></div></div>
+    <div class="step"><div class="n">5</div><div class="t">
+      <span class="zh">備有室內拖鞋，請使用室內拖鞋。</span>
+      <span class="en">Indoor slippers are provided. Please wear them indoors.</span></div></div>
+    <div class="step"><div class="n">6</div><div class="t">
+      <span class="zh">請輕輕開門，並輕輕關上，進入房內。</span>
+      <span class="en">Please open and close the room door gently, and come in.</span></div></div>
+  </section>
+
+  <section id="wifi">
+    <h2><span class="zh">WiFi</span><span class="en">Internet</span></h2>
+    <div class="wifi">
+      <div><label>帳號 · NETWORK</label><span>25H1F</span></div>
+      <div><label>密碼 · PASSWORD</label><span>16881688</span></div>
+    </div>
+    <div class="alert">
+      <span class="zh">⚠️ 請不要將衛生紙或其他物品丟入馬桶，以免堵塞。若因馬桶堵塞產生維修費用，將收取 NTD $2,000。</span>
+      <span class="en">⚠️ Please do NOT flush toilet paper or any other items down the toilet to prevent blockage. A repair fee of NTD $2,000 will be charged for clogs caused by such items.</span>
+    </div>
+    <div class="thanks"><span class="zh">感謝您的配合，祝您旅途愉快！</span><span class="en">Thank you for your cooperation, and enjoy your stay!</span></div>
+  </section>
+
+  <section id="rules">
+    <h2><span class="zh">住宿規則</span><span class="en">House rules</span></h2>
+    <div class="rule"><b class="i">01</b><div>
+      <span class="zh">🚭 房源內<b>全面禁煙</b>，麻煩到室外享用。凡是退房時發現在房源內吸煙者，一律額外酌收清洗費 NTD 2,000 元。P.S. 若有吸菸需求，可前往一樓抽菸。</span>
+      <span class="en">🚭 <b>No smoking indoors.</b> Please smoke outside. A cleaning fee of NTD 2,000 will be charged if smoking is found inside at check-out. P.S. If you need to smoke, you may go to the ground floor.</span></div></div>
+    <div class="rule"><b class="i">02</b><div>
+      <span class="zh">🔇 本場所有嚴格的安靜時段規定：<b>晚上 10 點至上午 10 點</b>。請注意說話、音樂等音量，10 點後請保持安靜，以免打擾鄰居。一旦違反規定，第一次給予善意提示，第二次會直接請您退房，並向 Airbnb 反應，同時取消剩餘住宿天數，不做任何退款。<span class="warn"> ⚠️</span></span>
+      <span class="en">🔇 Strict quiet hours: <b>10:00 PM – 10:00 AM</b>. Please keep your voice and music volume low and stay quiet after 10 PM so as not to disturb the neighbors. First violation: a friendly reminder. Second violation: you will be asked to check out immediately, we will report to Airbnb, and the remaining nights will be canceled with no refund. <span class="warn">⚠️</span></span></div></div>
+    <div class="rule"><b class="i">03</b><div>
+      <span class="zh">退房請記得檢查隨身物品。</span>
+      <span class="en">Please check your belongings before check-out.</span></div></div>
+    <div class="rule"><b class="i">04</b><div>
+      <span class="zh">如不慎將食物醬料或飲料打翻，沾到沙發或床單被套上，將額外酌收清洗費 NTD 500 元，請在房源內用餐時多加注意。<span class="warn"> ⚠️</span></span>
+      <span class="en">If food, sauce or drinks are spilled on the sofa or bedding, an additional cleaning fee of NTD 500 will be charged. Please be careful when eating indoors. <span class="warn">⚠️</span></span></div></div>
+    <div class="rule"><b class="i">05</b><div>
+      <span class="zh">💡 響應政府宣導環保節能減碳，離開房間時請隨手關燈、關冷氣，讓我們一起愛護地球的資源。⭐️</span>
+      <span class="en">💡 To save energy, please turn off the lights and air conditioning when you leave the room. Let's protect our planet together. ⭐️</span></div></div>
+    <div class="rule"><b class="i">06</b><div>
+      <span class="zh">垃圾袋放在公共區域的推車裡，免費提供使用。</span>
+      <span class="en">Trash bags are on the cart in the common area, free to use.</span></div></div>
+    <div class="rule"><b class="i">07</b><div>
+      <span class="zh">🍳 公共區域提供電熱水壺、微波爐、冰箱，免費使用。</span>
+      <span class="en">🍳 An electric kettle, microwave and fridge are provided in the common area, free to use.</span></div></div>
+    <div class="rule"><b class="i">08</b><div>
+      <span class="zh">房間內有為您準備吹風機。</span>
+      <span class="en">A hair dryer is provided in the room.</span></div></div>
+    <div class="rule"><b class="i">09</b><div>
+      <span class="zh">進門右手邊有大型垃圾桶，請在丟棄前先將垃圾袋綁緊。</span>
+      <span class="en">There is a large trash bin on the right as you enter. Please tie the bag tightly before disposing of it.</span></div></div>
+    <div class="rule"><b class="i">10</b><div>
+      <span class="zh">餐具使用後，請清洗乾淨。</span>
+      <span class="en">Please wash all tableware after use.</span></div></div>
+    <div class="rule"><b class="i">11</b><div>
+      <span class="zh">🥿 建議您在室內穿上提供的拖鞋，不要穿鞋進入室內。</span>
+      <span class="en">🥿 We recommend wearing the provided slippers indoors. Please do not wear shoes inside.</span></div></div>
+    <div class="rule"><b class="i">12</b><div>
+      <span class="zh">🚿 淋浴間備有<b>浴室拖鞋</b>，請換上使用。淋浴後請用<b>刮刀把水刮乾</b>。</span>
+      <span class="en">🚿 Bathroom slippers are provided in the shower room — please change into them. After showering, please <b>squeegee the water dry</b>.</span></div></div>
+    <div class="rule"><b class="i">13</b><div>
+      <span class="zh">🚻 本房源為<b>共用廁所</b>，請保持整潔並體諒其他住客。</span>
+      <span class="en">🚻 The toilet is <b>shared</b>. Please keep it clean and be considerate of other guests.</span></div></div>
+  </section>
+
+  <section id="policy">
+    <h2><span class="zh">訂房規定</span><span class="en">Reservation policy</span></h2>
+    <div class="rule"><b class="i">1</b><div>
+      <span class="zh">訂單一旦確認，<b>不可取消</b>。</span>
+      <span class="en">Once a reservation is confirmed, it <b>cannot be canceled</b>.</span></div></div>
+    <div class="rule"><b class="i">2</b><div>
+      <span class="zh"><b>取消或縮短行程規定：</b>因個人原因調整住宿日期或提前退房，剩餘天數視為取消訂單，不做退款。</span>
+      <span class="en"><b>Cancellation / shortened stay:</b> If you change your dates or check out early for personal reasons, the remaining days are treated as a cancellation with <b>no refund</b>.</span></div></div>
+    <div class="rule"><b class="i">3</b><div>
+      <span class="zh"><b>延遲退房規定：</b>如果接下來的天數開放預訂，可以延長住宿時間，請先與我們確認。額外費用如下：<br>• 下午 1 點前退房：日費的 50%<br>• 下午 1 點之後退房：日費的 100%<br>延長入住僅適用於客人完成整個預訂的情況。縮短住宿時間則視為取消預訂，請參閱取消規定。</span>
+      <span class="en"><b>Late check-out:</b> If the following dates are available, you may extend your stay. Please check with us first. Extra fees:<br>• Check-out until 1:00 PM: 50% of the daily rate<br>• Check-out after 1:00 PM: 100% of the daily rate<br>Extensions only apply if the guest completes the full reservation. Shortening your stay is treated as a cancellation — see the cancellation policy above.</span></div></div>
+    <div class="rule"><b class="i">4</b><div>
+      <span class="zh"><b>延遲退房服務：</b>六月至八月、十二月至一月期間，不提供延遲退房服務。</span>
+      <span class="en"><b>Late check-out service:</b> Not available from June to August and from December to January.</span></div></div>
+    <div class="rule"><b class="i">5</b><div>
+      <span class="zh"><b>住宿期間清潔服務：</b>房價不包括住宿期間的清潔服務，若您需要清潔服務，請隨時聯繫我們。</span>
+      <span class="en"><b>Housekeeping during your stay:</b> The room rate does not include housekeeping. If you need cleaning during your stay, please contact us.</span></div></div>
+  </section>
+  <section id="nearby">
+    <h2><span class="zh">周邊資訊</span><span class="en">Nearby</span></h2>
+
+    <h3 class="grp"><span class="zh">生活機能</span><span class="en">Essentials</span></h3>
+    <div class="place">
+      <div class="pn"><span class="zh">全聯福利中心（大安延吉店）</span><span class="en">PX Mart Supermarket (Da'an Yanji Store)</span></div>
+      <div class="pd"><span class="zh">距離約 200 公尺 · 步行約 3 分鐘 · 營業時間：08:00–23:00 · 市民大道四段190號</span><span class="en">About 200 m · ~3 min walk · Open 08:00–23:00 · No. 190, Sec. 4, Civic Blvd.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=16475876844480176047" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh">戴克斯特 24 小時自助洗衣</span><span class="en">Dexter 24H Self-service Laundromat</span></div>
+      <div class="pd"><span class="zh">距離約 300 公尺 · 步行約 5 分鐘 · 營業時間：24 小時 · 延吉街39號</span><span class="en">About 300 m · ~5 min walk · Open 24 hours · No. 39, Yanji St.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=13708049815322839718" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+
+    <h3 class="grp"><span class="zh">美食推薦</span><span class="en">Food</span></h3>
+    <div class="place">
+      <div class="pn"><span class="zh">Chin Hua Jiao（火鍋）</span><span class="en">Chin Hua Jiao — Hot Pot</span></div>
+      <div class="pd"><span class="zh">步行約 2 分鐘 · 酸菜白肉風味湯底與花椒麻香很受歡迎，建議先訂位。營業：11:30–01:00（週末 11:00 起）。</span><span class="en">~2 min walk · Popular for its tangy cabbage broth and Sichuan peppercorn flavor; reservations recommended. Open 11:30–01:00 (from 11:00 on weekends).</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=9893703647419542615" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh">Sung（餐酒館）</span><span class="en">Sung — Bistro</span></div>
+      <div class="pd"><span class="zh">步行約 2 分鐘 · 台式與國際料理的精緻餐酒館，需先訂位。營業：12:00–16:00、17:00–23:30。</span><span class="en">~2 min walk · An upscale bistro with Taiwanese and international dishes; reservations required. Open 12:00–16:00, 17:00–23:30.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=11836876023204963664" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh">Star Steak（牛排）</span><span class="en">Star Steak — Steakhouse</span></div>
+      <div class="pd"><span class="zh">步行約 3 分鐘 · 氣氛優雅的牛排館，適合慶祝或約會，建議訂位。營業：11:30–14:30、17:30–22:00。</span><span class="en">~3 min walk · A cozy, upscale steakhouse for celebrations or dates; reservations recommended. Open 11:30–14:30, 17:30–22:00.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=14575023610180430599" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh">The Shrimp Daddy（海鮮）</span><span class="en">The Shrimp Daddy — Cajun Seafood</span></div>
+      <div class="pd"><span class="zh">步行約 4 分鐘 · 卡郡風味蝦蟹海鮮鍋，適合朋友聚餐。營業：平日 17:30–23:00，假日 11:30–23:00。</span><span class="en">~4 min walk · Cajun-style shrimp boils, great for groups. Open 17:30–23:00 on weekdays, 11:30–23:00 on weekends.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=1374911853451900202" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh">Ya Yuen（港式點心）</span><span class="en">Ya Yuen — Cantonese Dim Sum</span></div>
+      <div class="pd"><span class="zh">步行約 5 分鐘 · 老派港式飲茶與點心，位於國父紀念館旁。營業：每日 11:00–21:30。</span><span class="en">~5 min walk · Old-school Hong Kong–style dim sum, next to Dr. Sun Yat-sen Memorial Hall. Open daily 11:00–21:30.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=12860480954530272104" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+    <div class="place">
+      <div class="pn"><span class="zh">Pinnada（日式炸豬排）</span><span class="en">Pinnada — Tonkatsu</span></div>
+      <div class="pd"><span class="zh">步行約 7 分鐘 · 厚切豬排，以雙油溫油炸聞名，建議訂位。營業：平日 11:30–14:30、17:30–21:30。</span><span class="en">~7 min walk · Thick-cut pork cutlets fried with a dual-oil-temperature method; reservations recommended. Weekdays 11:30–14:30, 17:30–21:30.</span></div>
+      <a class="pl" href="https://maps.google.com/maps?cid=10213957957667134988" target="_blank" rel="noopener">地圖 MAP →</a>
+    </div>
+
+    <p class="note"><span class="zh">距離與步行時間為估算，營業時間可能異動，請以 Google 地圖為準。</span><span class="en">Distances and walking times are estimates. Opening hours may change — please check Google Maps.</span></p>
+  </section>
+</main>
+
+<footer>
+  <span>光復南路 · Guangfu S. Rd.</span><br>
+  台北市大安區光復南路72巷23弄25號1樓<br>
+  感謝您的配合，祝您旅途愉快 ✦ Thank you, enjoy your stay
+</footer>
+
+<script>
+function setLang(mode,btn){
+  document.querySelectorAll('.lang button').forEach(function(b){b.classList.remove('on')});
+  btn.classList.add('on');
+  document.querySelectorAll('.en').forEach(function(el){el.style.display=(mode==='zh')?'none':''});
+  document.querySelectorAll('.zh').forEach(function(el){el.style.display=(mode==='en')?'none':''});
+}
+</script>
+</body>
+</html>
